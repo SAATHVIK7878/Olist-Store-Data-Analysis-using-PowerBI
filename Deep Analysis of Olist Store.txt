@@ -1,0 +1,60 @@
+ Deep Analysis of Olist Store
+ Business Growth & Customer Expansion
+
+Olist recorded over 99K orders and 99K customers between 2016 and 2018, growing from just 329 orders in 2016 to 54K in 2018, indicating rapid business expansion and increased customer adoption.
+
+ Product Portfolio & Delivery Performance
+
+The platform offers over 32K products, with an average delivery delay of 3.18 days, highlighting scope for improving logistics efficiency.
+
+ Regional Revenue Concentration
+
+Cities such as São Paulo and Rio de Janeiro contribute the highest revenue, indicating strong market dominance in major urban regions.
+
+ Customer Distribution
+
+São Paulo leads with ~42K customers, followed by Rio de Janeiro (~13K), showing that customer base is highly concentrated in a few key states.
+
+ Market Dominance Insight
+
+The dominance of São Paulo across sales, customers, and sellers indicates high urban demand and strong customer engagement, but also reflects dependency on specific regions.
+
+ Seller Performance Analysis
+
+Seller activity is heavily concentrated in São Paulo, generating the highest revenue (~2.7M), while other cities like Ibitinga contribute significantly less, indicating uneven seller distribution.
+
+ Early Stage Challenges (2016)
+
+In 2016, the average rating was relatively low (~3.14) and delivery delays were extremely high (~69 days), reflecting poor logistics performance during the initial phase.
+
+ Operational Improvement Over Time
+
+From 2017 onwards, Olist significantly improved operations, increasing average ratings to 4.09 while reducing delivery delays to 0.75 days, demonstrating strong logistics optimization.
+
+ Customer Experience Insight
+
+Improved delivery performance has positively impacted customer satisfaction, as reflected in rising ratings over time.
+
+ Revenue vs Customer Satisfaction
+
+Some high-revenue categories still maintain only moderate ratings (~4.09), indicating opportunities to improve product quality or service experience.
+
+ RECOMMENDATIONS
+
+ Geographic Expansion
+
+Olist should expand operations in high-performing cities like São Paulo and Rio de Janeiro while improving presence in underperforming regions.
+
+ Logistics Optimization
+
+Continued focus on delivery efficiency is essential to maintain high customer satisfaction levels.
+
+ Customer-Centric Strategy
+
+Leveraging customer feedback and improving service quality can further enhance ratings and retention.
+
+Category-Level Improvement
+
+Focus on improving customer experience in high-revenue categories to maximize long-term value.
+
+
